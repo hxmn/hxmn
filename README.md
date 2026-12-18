@@ -1,6 +1,6 @@
 ### Hi, I'm Ilya 👋
 
-Engineering leader at **Numerical Design**. I move teams to agentic software development:
+Engineering leader at **NumDes**. I move teams to agentic software development:
 AI agents plan, build and review the work, and engineers direct them and approve the result.
 
 I build the tools for this in the open, in Rust. Each one turns a team system into plain files
