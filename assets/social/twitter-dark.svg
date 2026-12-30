@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="44" viewBox="0 0 120 44" role="img" aria-label="Twitter">
+  <title>Twitter</title>
+  <rect width="120" height="44" rx="22" fill="#767680" fill-opacity="0.24"/>
+  <g transform="translate(18 12) scale(.83333)"><path fill="#fff" d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></g>
+  <text x="46" y="28" fill="#fff" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text','Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="17" font-weight="600" textLength="54" lengthAdjust="spacingAndGlyphs">Twitter</text>
+</svg>
