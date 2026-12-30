@@ -1,8 +1,8 @@
 <!-- TODO: replace the ORCID and Twitter links with real profile URLs -->
 <p align="right">
   <a href="https://www.linkedin.com/in/ilya-ashikhmin/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social/linkedin-dark.svg"><img src="assets/social/linkedin-light.svg" alt="LinkedIn" height="28"></picture></a>
-  <a href="https://orcid.org/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social/orcid-dark.svg"><img src="assets/social/orcid-light.svg" alt="ORCID" height="28"></picture></a>
-  <a href="https://x.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social/twitter-dark.svg"><img src="assets/social/twitter-light.svg" alt="Twitter" height="28"></picture></a>
+  <a href="https://orcid.org/0000-0002-8421-7332"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social/orcid-dark.svg"><img src="assets/social/orcid-light.svg" alt="ORCID" height="28"></picture></a>
+  <a href="https://x.com/ilaleks"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social/twitter-dark.svg"><img src="assets/social/twitter-light.svg" alt="Twitter" height="28"></picture></a>
 </p>
 
 ### Hi, I'm Ilya 👋
